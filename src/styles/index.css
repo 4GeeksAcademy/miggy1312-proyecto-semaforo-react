@@ -9,3 +9,46 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.semaforo {
+    background: black;
+    width: 95px;
+    height: 250px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.luz-roja {
+    border-radius: 50%;
+    background: red;
+    width: 75px;
+    height: 75px;
+}
+
+.luz-amarilla {
+    border-radius: 50%;
+    background: yellow;
+    width: 75px;
+    height: 75px;
+}
+.luz-verde {
+    border-radius: 50%;
+    background: green;
+    width: 75px;
+    height: 75px;
+}
+.selected {
+    box-shadow: 0px 0px 20px 10px yellow;
+}
+.soporte-semaforo{
+    background: black;
+    height: 50px;
+    width: 15px;
+}
+.contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
